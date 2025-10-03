@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1525
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Spiral of doom", "Spiral of doom\Spiral of doom.pyproj", "{014DE15D-9FDD-4FEC-88B7-4D0729F682C8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{014DE15D-9FDD-4FEC-88B7-4D0729F682C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{014DE15D-9FDD-4FEC-88B7-4D0729F682C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6DF537EA-ACD3-4E95-BD60-B4B23DD203CE}
+	EndGlobalSection
+EndGlobal
